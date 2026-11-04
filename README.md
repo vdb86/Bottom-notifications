@@ -29,16 +29,13 @@ And it works on your **lock screen** too: open the shade right over the lock scr
 ---
 
 <!-- whats-new:start -->
-## 🆕 What's new in 2.8
+## 🆕 What's new in 2.9
 
-- Several Pro features are now free.
-- New: lock the floating button's position, and choose how long to hold it before it moves (Button tab, Position card).
-- New with Pro: Screen lighting on the lock screen too (Lock screen card), and any of its settings can be different there. A notification that wakes the screen lights it, and unlocking carries the light on to the home screen.
-- The lock-screen button (Pro) now has the floating button's gestures and Action wheel. Actions that open something ask you to unlock first, and any gesture can be different on the lock screen.
-- The lock-screen button (Pro) now plays the floating button's appear and hide animation, also each time the screen turns on, and the animation can be different on the lock screen. Unlocking swaps it for the floating button without a blink.
-- Fixed the shade's newest notification sometimes sitting below the bottom edge, and the list creeping up by itself after opening or after swiping a notification away.
-- The floating button answers a tap at once, also while notifications are arriving and Screen lighting plays. (A tap used to wait a moment in case a second tap followed; two quick taps were lost.)
-- Fixed the lock-screen button (Pro) sometimes being invisible after the screen turned on, although it still worked when tapped.
+- Per-app button and Edge swipe behaviour: pick apps separately for Hide, Click through, Snap and Unsnap.
+- Fixed the floating button creeping away or landing in the wrong place after rotating the phone, also when leaving an app where it snaps or unsnaps.
+- New: full-screen notifications. Pick apps, trigger words or a Notification manager rule, and their notifications show full screen when they arrive, with Snooze, Dismiss, Close and their own buttons. One app is free; with Pro, more apps, trigger words, rules, the lock screen and your own look.
+- New: choose the font of your notifications from the fonts on your phone (Shade tab), and with Pro a different font for any app.
+- New (Pro): Let taps through. A tap on the floating button or an Edge swipe strip can go to the app below while swipes keep working: set it as the Tap action, or only in the apps you pick. Needs the accessibility service (turn it off and on once after the update).
 
 [All release notes](RELEASE-NOTES.md)
 <!-- whats-new:end -->
@@ -65,6 +62,7 @@ Please search the [open issues](../../issues) first to avoid duplicates.
 - **A floating button you design** - shape, size, colours, icons around it, animations, and where it goes when you type, watch a video or turn the phone.
 - **Gestures everywhere** - a tap plus 16 swipes on the button, an Action wheel, and invisible Edge swipe strips on the sides of the screen.
 - **Screen lighting** - the screen edge and the space around the button light up when a notification arrives.
+- **Full-screen notifications** - the apps you pick, a trigger word or a rule show a notification full screen when it arrives, on the lock screen too if you like. [More below](#-full-screen-notifications).
 - **Animals** - a pixel-art dog or cat roams along the bottom of your screen, 35 to choose from. [More below](#-animals).
 - **Pin and protect** - keep a notification at the top or bottom of the shade, and stop the important ones from being swiped away or cleared.
 - **Widgets** - a full notification list widget (home and lock screen), slim icon strips and a count.
@@ -83,6 +81,7 @@ Please search the [open issues](../../issues) first to avoid duplicates.
 - **Buttons below the notification** (each switched on separately): Copy code, Open link, Call and Email appear under the notification's own buttons when it contains one of those. Copy code works on the lock screen without unlocking.
 - **Long-press** a row for: pin this notification at the top or the bottom, protect it, pin or protect the whole app, group it, exclude it, make a rule for it, or jump to the app's info and notification settings.
 - Small icons on the row show what is pinned or protected.
+- **Your font** - pick the font of your notifications from the fonts on your phone, with its weight, and a different one for any app.
 
 **Buttons at the bottom of the shade**
 
@@ -146,7 +145,9 @@ Both are part of Pro.
 **Its behaviour**
 
 - Snap to the screen edges with a fling.
-- Decide what it does when the keyboard is open, in full screen apps, in landscape, when there are no notifications, and in the apps you pick: work as usual, hide, let taps through, move above the keyboard, snap or unsnap.
+- Decide what it does when the keyboard is open, in full screen apps, in landscape and when there are no notifications: work as usual, hide, let taps through, move above the keyboard, snap or unsnap.
+- Per-app button behaviour: pick apps separately for Hide, Click through, Snap, Unsnap and Let taps through, and see every app's choice on one page.
+- Let taps through: a tap on the button goes to the app below while swipes, the Action wheel and moving the button keep working. Set it as the Tap action or only in the apps you pick. Needs the accessibility service.
 - Hide it while the shade is open.
 - Hide it for a while, or until the next notification, with a gesture.
 - Turn the button off entirely and open the shade another way (Edge swipe, a widget, the home screen or an automation app).
@@ -167,7 +168,7 @@ Both are part of Pro.
 - Tap a strip to run an action or open the Action wheel.
 - Swipe in to open the shade, or give each of 5 directions (up, in and up, in, in and down, down - short and long) its own action, or open a half Action wheel from the edge.
 - Both strips can share one set of actions (Mirror) or have their own.
-- An optional visible hint (pill, rectangle or rounded rectangle) in your colour, and its own behaviour for the keyboard, full screen apps and the apps you pick.
+- An optional visible hint (pill, rectangle or rounded rectangle) in your colour, and its own behaviour for the keyboard, full screen apps and per app (hide, let touches through, or let only taps through while swipes still work). The Tap slot can let the tap through too.
 
 **What a gesture can do**
 
@@ -193,6 +194,18 @@ A new notification lights up the screen, with a screen-border effect and an effe
 - Rules can light up in their own style.
 - On the lock screen too (Pro), with its own look if you like - [see above](#-on-your-lock-screen).
 
+---
+
+## 📺 Full-screen notifications
+
+The notifications that matter can take the whole screen when they arrive.
+
+- **Choose what shows full screen** - apps you pick, notifications that contain a trigger word, or any Notification manager rule (Show full screen). One more way in: long-press a notification and pick "Show this app full screen".
+- **Snooze, dismiss or close** - Close takes it off the screen and leaves it in the shade; the notification's own buttons and reply work right there, and a tap opens it.
+- **On the lock screen too** - each app, word or rule can show over the lock screen and wake the screen, keep alerting until you react, and wait a while before the next one (cooldown).
+- **Several at once** - one after another, the newest replacing the one shown, or stacked to swipe through. Do Not Disturb is followed if you like.
+- **Your look** - a dimmed or coloured background or the notification's own picture, a card or edge to edge, sizes (button text too), buttons as labels or round icons, the shade's animations, and closing by itself.
+- **Show only what you want** - switch the app icon, app name, time, large icon, title, text and picture on or off one by one. A picture is always shown whole, as large as the screen allows.
 ---
 
 ## 🐾 Animals
@@ -268,9 +281,9 @@ A rule watches for the notifications you describe, then acts on them - no tappin
 
 ## ⭐ Free and Pro
 
-Bottom notifications is free to use. **Pro** is a one-time purchase - no subscription, no recurring charges - and unlocks themes and the theme editor, the lock screen shade, button and Screen lighting, per-app colours, line limits and filters, full shade styling and browsing styles, button gestures, the Action wheel and Edge swipe actions, the icon cluster and button animations, button behaviour, grouping, unlimited rules, and the other 33 animals with every animal setting.
+Bottom notifications is free to use. **Pro** is a one-time purchase - no subscription, no recurring charges - and unlocks themes and the theme editor, the lock screen shade, button and Screen lighting, full-screen notifications for more than one app (with trigger words, rules, the lock screen and their look), per-app colours, fonts, line limits and filters, full shade styling and browsing styles, button gestures, the Action wheel and Edge swipe actions, the icon cluster and button animations, button behaviour, grouping, unlimited rules, and the other 33 animals with every animal setting.
 
-Free includes the bottom shade, the floating button's look and position (off-screen too, a separate position when snapped, and locking it in place), snooze and Actions, pinning a notification, the Clear all and Settings shade buttons, the controls in bn's own notification, one rule, Screen lighting with every effect and option, Edge swipe to open the shade (each strip can have its own touch area), backup and restore, the Labrador and the House Cat, Material You, icon packs, and the icon strip and count widgets.
+Free includes the bottom shade, the notification font, full-screen notifications for one app, the floating button's look and position (off-screen too, a separate position when snapped, and locking it in place), snooze and Actions, pinning a notification, the Clear all and Settings shade buttons, the controls in bn's own notification, one rule, Screen lighting with every effect and option, Edge swipe to open the shade (each strip can have its own touch area), backup and restore, the Labrador and the House Cat, Material You, icon packs, and the icon strip and count widgets.
 
 If Pro ever ends, your Pro settings are kept and come back when Pro does.
 
@@ -309,20 +322,21 @@ If Pro ever ends, your Pro settings are kept and come back when Pro does.
 - **No ads. No trackers. No analytics.**
 - **No account, no sign-up, no email required.**
 
-The only things the app needs are notification access (so it can show your notifications) and permission to display over other apps (so the button and shade can appear). Everything else is optional and only powers extra features - usage access (the button's per-app behaviour and Previous app), the Accessibility Service below, Do Not Disturb access, alarms (so rule reminders go off on time), contacts (only for the rule condition "from a contact") and ignoring battery optimisation. A **Permissions page** shows what is granted, what each permission is for, and takes you straight to the right setting for anything missing. You are always in control.
+The only things the app needs are notification access (so it can show your notifications) and permission to display over other apps (so the button and shade can appear). Everything else is optional and only powers extra features - usage access (per-app behaviour for the button and Edge swipe, and Previous app), the Accessibility Service below, Do Not Disturb access, alarms (so rule reminders go off on time), contacts (only for the rule condition "from a contact") and ignoring battery optimisation. A **Permissions page** shows what is granted, what each permission is for, and takes you straight to the right setting for anything missing. You are always in control.
 
 ---
 
 ## 🔑 How this app uses the Accessibility Service
 
-Bottom notifications includes an optional Accessibility Service. It is turned **OFF by default**, you are never required to enable it, and every other feature works fully without it. If you choose to turn it on, it powers four things:
+Bottom notifications includes an optional Accessibility Service. It is turned **OFF by default**, you are never required to enable it, and every other feature works fully without it. If you choose to turn it on, it powers five things:
 
 1. **Keyboard awareness** - it detects when the on-screen keyboard is visible and where it sits, so the floating button, the Edge swipe strips and the animal can move out of the way, let taps through or hide while you type.
 2. **Navigation gestures** - it performs Back, Home, and Recent-apps actions when you assign one of those to a button or Edge swipe gesture.
 3. **Rule actions** - Android only allows rules to press a notification's own buttons, open it, or reply while an accessibility service is on. The service itself taps nothing and reads nothing extra for this.
 4. **The button and Screen lighting on the lock screen** (Pro, only if you turn them on) - Android only lets an accessibility service draw over the lock screen, so the service shows the floating button and Screen lighting there while your phone is locked. It reads nothing for this.
+5. **Let taps through** (only if you turn it on) - when you set a button or Edge swipe tap to "Let taps through", or pick apps for it, Android cannot hand your tap on to the app below, so the service performs that one tap at the same spot for you. It reads nothing for this.
 
-The service only checks whether the keyboard is showing and where, and draws the lock screen button and Screen lighting if you turned them on. It does **NOT** read, log, record, collect, or transmit the content of your screen, your keystrokes, or any personal data, and nothing it observes ever leaves your device. You can turn it off at any time in Android's Accessibility settings.
+The service only checks whether the keyboard is showing and where, draws the lock screen button and Screen lighting if you turned them on, and repeats your tap for the app below when you let taps through. It does **NOT** read, log, record, collect, or transmit the content of your screen, your keystrokes, or any personal data, and nothing it observes ever leaves your device. You can turn it off at any time in Android's Accessibility settings.
 
 ---
 

@@ -2,6 +2,14 @@
 
 What changed in each version of [Bottom notifications](https://play.google.com/store/apps/details?id=com.bottomnotifications.app), newest first. The same text as the app's What's new page.
 
+## 2.9
+
+- Per-app button and Edge swipe behaviour: pick apps separately for Hide, Click through, Snap and Unsnap.
+- Fixed the floating button creeping away or landing in the wrong place after rotating the phone, also when leaving an app where it snaps or unsnaps.
+- New: full-screen notifications. Pick apps, trigger words or a Notification manager rule, and their notifications show full screen when they arrive, with Snooze, Dismiss, Close and their own buttons. One app is free; with Pro, more apps, trigger words, rules, the lock screen and your own look.
+- New: choose the font of your notifications from the fonts on your phone (Shade tab), and with Pro a different font for any app.
+- New (Pro): Let taps through. A tap on the floating button or an Edge swipe strip can go to the app below while swipes keep working: set it as the Tap action, or only in the apps you pick. Needs the accessibility service (turn it off and on once after the update).
+
 ## 2.8
 
 - Several Pro features are now free.
