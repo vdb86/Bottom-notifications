@@ -29,13 +29,9 @@ And it works on your **lock screen** too: open the shade right over the lock scr
 ---
 
 <!-- whats-new:start -->
-## 🆕 What's new in 2.9
+## 🆕 What's new in 3.0
 
-- Per-app button and Edge swipe behaviour: pick apps separately for Hide, Click through, Snap and Unsnap.
-- Fixed the floating button creeping away or landing in the wrong place after rotating the phone, also when leaving an app where it snaps or unsnaps.
-- New: full-screen notifications. Pick apps, trigger words or a Notification manager rule, and their notifications show full screen when they arrive, with Snooze, Dismiss, Close and their own buttons. One app is free; with Pro, more apps, trigger words, rules, the lock screen and your own look.
-- New: choose the font of your notifications from the fonts on your phone (Shade tab), and with Pro a different font for any app.
-- New (Pro): Let taps through. A tap on the floating button or an Edge swipe strip can go to the app below while swipes keep working: set it as the Tap action, or only in the apps you pick. Needs the accessibility service (turn it off and on once after the update).
+- New: Time and date (Shade tab). Choose how notification times read: 24 or 12 hours, with or without seconds, a date format, your own pattern, or "5 min ago". And show a clock with the date above the shade, on the lock screen too, in the size and colour you like. Widgets can follow the shade or use their own format.
 
 [All release notes](RELEASE-NOTES.md)
 <!-- whats-new:end -->
@@ -64,6 +60,7 @@ Please search the [open issues](../../issues) first to avoid duplicates.
 - **Screen lighting** - the screen edge and the space around the button light up when a notification arrives.
 - **Full-screen notifications** - the apps you pick, a trigger word or a rule show a notification full screen when it arrives, on the lock screen too if you like. [More below](#-full-screen-notifications).
 - **Animals** - a pixel-art dog or cat roams along the bottom of your screen, 35 to choose from. [More below](#-animals).
+- **Time and date your way** - notification times in 24 or 12 hours, with a date format or your own pattern, or as "5 min ago", and a clock with the date above the shade.
 - **Pin and protect** - keep a notification at the top or bottom of the shade, and stop the important ones from being swiped away or cleared.
 - **Widgets** - a full notification list widget (home and lock screen), slim icon strips and a count.
 - **Your look** - Material You, 75 ready-made themes, your own themes, icon packs and your own icon for any app.
@@ -82,6 +79,8 @@ Please search the [open issues](../../issues) first to avoid duplicates.
 - **Long-press** a row for: pin this notification at the top or the bottom, protect it, pin or protect the whole app, group it, exclude it, make a rule for it, or jump to the app's info and notification settings.
 - Small icons on the row show what is pinned or protected.
 - **Your font** - pick the font of your notifications from the fonts on your phone, with its weight, and a different one for any app.
+- **Time and date** - show a notification's time in 24 or 12 hours, with or without seconds, with the date format you like (or the date on today's notifications too), with your own pattern like a spreadsheet's, or as "5 min ago" (for the first hour only, if you like).
+- **A clock above the shade** - the current time, and the date on a second line, in the empty space above your notifications, in your size and colour.
 
 **Buttons at the bottom of the shade**
 
@@ -90,7 +89,7 @@ Please search the [open issues](../../issues) first to avoid duplicates.
 **Browsing styles and animations**
 
 - 20 browsing styles: List, Ferris wheel, Card stack, Spotlight, Coverflow, Wave, Fan, Origami, Flythrough, Swivel, Helix, Sway, Cascade, Tumble, Book, Swirl, Conveyor, Crescent, Lens (Android 12+) and Pinch.
-- 35 open and close animations, or none at all.
+- 35 open and close animations, or none at all, at the speed you choose (0.5x to 2x).
 - Wrap-around scrolling, push or pull to close, notifications shown in full, a starting position, remembering where you scrolled, and fine-tuning for swipe distance and speed.
 - **Easier swiping**, each switched on separately: Diagonal swipes lets a thumb's arc still swipe a notification away instead of scrolling, and Dismiss cue gives a short vibration and dims the row once letting go will dismiss it.
 
@@ -120,7 +119,7 @@ Please search the [open issues](../../issues) first to avoid duplicates.
 
 Your notifications at the bottom of the lock screen too - no unlocking just to see what came in.
 
-- **Lock screen shade** - open the shade right over the lock screen: read, swipe away, snooze, use the notification's buttons and reply without unlocking (or ask for an unlock first, your choice). It can have its own look, and opening a notification asks for the unlock.
+- **Lock screen shade** - open the shade right over the lock screen: read, swipe away, snooze, use the notification's buttons and reply without unlocking (or ask for an unlock first, your choice). It can have its own look (a clock and date above it too, in place of the lock screen's own), and opening a notification asks for the unlock.
 - **Button on the lock screen** - the floating button sits on the lock screen while the phone is locked: tap it to open the shade, hold it, then drag or fling it to move it. Its gestures and Action wheel work there too (an action that opens an app asks for the unlock first), and it appears and hides with the floating button's animation. It shares the floating button's position and settings, and any setting (or its position) can be different on the lock screen. Needs the accessibility service.
 - **Screen lighting on the lock screen** - a new notification lights up the lock screen too, round the lock-screen button, also when it wakes the screen; unlock while it plays and it carries on over your home screen. Any of its settings can be different on the lock screen. Needs the accessibility service.
 - **Other ways** - a Bottom notifications widget on the lock screen (on Samsung with Good Lock), or an automation app like MacroDroid opening the shade from a volume-button long press. The app shows you how, step by step.
@@ -141,6 +140,7 @@ Both are part of Pro.
 - **Charging indicator** - a ring or progress ring with 5 animations: Sweep, Breathe, Orbiting dot, Fill and Liquid fill.
 - **New-notification animation** - Pop, Wiggle, Glow flash or Hop.
 - **Appear and hide** with any of the shade's 35 animations, travelling to and from the nearest screen edge. "Try it" plays it on the real button.
+- **Animation speed** - the appear and hide, the new-notification animation and the swipe feedback each have their own speed, 0.5x to 2x (the shade, full-screen notifications and the Action wheel too). They keep that speed whatever the developer options' animation scale is.
 
 **Its behaviour**
 
@@ -159,7 +159,7 @@ Both are part of Pro.
 **Button gestures**
 
 - A tap plus 8 swipe directions, each with a short and a long swipe - 16 slots, each doing whatever you choose, with a visual configurator for the directions and distances.
-- **Or an Action wheel** - swipe from the button and a wheel of actions opens in three rings around it: slide onto one and lift. The rings follow the button's shape, and slots that would fall off screen move to where you can reach them. Rename slots, drag to swap them, choose the icon size, spacing, names, vibration, background dim and opacity, and whether the wheel opens where you touch or at a fixed spot.
+- **Or an Action wheel** - swipe from the button and a wheel of actions opens in three rings around it: slide onto one and lift. The rings follow the button's shape, and slots that would fall off screen move to where you can reach them. Rename slots, drag to swap them, choose the icon size, spacing, names, vibration, background dim, opacity and opening speed, and whether the wheel opens where you touch or at a fixed spot.
 - A small animation (Nudge, Tilt, Pop or Glow) confirms the gesture.
 
 **Edge swipe**
@@ -259,7 +259,7 @@ A rule watches for the notifications you describe, then acts on them - no tappin
 
 ## 🧩 Widgets and other ways in
 
-- **Notification list widget** - the full shade on your home screen (and lock screen), with its own sort order and look.
+- **Notification list widget** - the full shade on your home screen (and lock screen), with its own sort order, look and time format.
 - **Icon strip widgets** - a slim row or column of notification icons.
 - **Count widget** - a tiny unread count.
 - **Open it your way** - long-press the app icon for "Show shade", add a separate shade icon to your launcher, or start it from an automation app like MacroDroid or Tasker.
@@ -281,9 +281,9 @@ A rule watches for the notifications you describe, then acts on them - no tappin
 
 ## ⭐ Free and Pro
 
-Bottom notifications is free to use. **Pro** is a one-time purchase - no subscription, no recurring charges - and unlocks themes and the theme editor, the lock screen shade, button and Screen lighting, full-screen notifications for more than one app (with trigger words, rules, the lock screen and their look), per-app colours, fonts, line limits and filters, full shade styling and browsing styles, button gestures, the Action wheel and Edge swipe actions, the icon cluster and button animations, button behaviour, grouping, unlimited rules, and the other 33 animals with every animal setting.
+Bottom notifications is free to use. **Pro** is a one-time purchase - no subscription, no recurring charges - and unlocks themes and the theme editor, the lock screen shade, button and Screen lighting, full-screen notifications for more than one app (with trigger words, rules, the lock screen and their look), per-app colours, fonts, line limits and filters, full shade styling and browsing styles, button gestures, the Action wheel and Edge swipe actions, the icon cluster and button animations, animation speed, button behaviour, grouping, unlimited rules, and the other 33 animals with every animal setting.
 
-Free includes the bottom shade, the notification font, full-screen notifications for one app, the floating button's look and position (off-screen too, a separate position when snapped, and locking it in place), snooze and Actions, pinning a notification, the Clear all and Settings shade buttons, the controls in bn's own notification, one rule, Screen lighting with every effect and option, Edge swipe to open the shade (each strip can have its own touch area), backup and restore, the Labrador and the House Cat, Material You, icon packs, and the icon strip and count widgets.
+Free includes the bottom shade, the notification font, time and date formats with the clock above the shade, full-screen notifications for one app, the floating button's look and position (off-screen too, a separate position when snapped, and locking it in place), snooze and Actions, pinning a notification, the Clear all and Settings shade buttons, the controls in bn's own notification, one rule, Screen lighting with every effect and option, Edge swipe to open the shade (each strip can have its own touch area), backup and restore, the Labrador and the House Cat, Material You, icon packs, and the icon strip and count widgets.
 
 If Pro ever ends, your Pro settings are kept and come back when Pro does.
 

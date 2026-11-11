@@ -2,6 +2,14 @@
 
 What changed in each version of [Bottom notifications](https://play.google.com/store/apps/details?id=com.bottomnotifications.app), newest first. The same text as the app's What's new page.
 
+## 3.0
+
+- New: Time and date (Shade tab). Choose how notification times read: 24 or 12 hours, with or without seconds, a date format, your own pattern, or "5 min ago". And show a clock with the date above the shade, on the lock screen too, in the size and colour you like. Widgets can follow the shade or use their own format.
+
+## 2.9.1
+
+- New (Pro): Animation speed. Make the shade's open and close, the floating button's appear and hide, full-screen notifications, the new-notification animation, the swipe feedback and the Action wheel faster or slower (0.5x to 2x). They now play at the same speed whatever the developer options' animation scale is.
+
 ## 2.9
 
 - Per-app button and Edge swipe behaviour: pick apps separately for Hide, Click through, Snap and Unsnap.
