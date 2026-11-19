@@ -2,6 +2,14 @@
 
 What changed in each version of [Bottom notifications](https://play.google.com/store/apps/details?id=com.bottomnotifications.app), newest first. The same text as the app's What's new page.
 
+## 3.1
+
+- New (Pro): Show extra buttons (Shade tab, Buttons and progress bar). Some apps put buttons inside their own notification design, where they did not show up. Switch it on and they appear on a line of their own under the app's buttons, in the shade, on the lock screen and in widgets.
+- New (Pro): Snooze all for grouped notifications (Notification grouping). A group now has Snooze all next to Dismiss all, also in its long-press menu, so its notifications come back later instead of being gone. It uses your snooze times and shows while the snooze button is switched on.
+- New (Pro): Full-screen notifications get the shade's styling. Pick the card's colour (or a gradient, or no card), its border and corners, the size, bold and colour of the app name, time, title and text, their alignment and line limits, the large icon's shape, a font of their own, and the buttons' colours, corners, padding and border.
+- New (Pro): Snooze or dismiss one notification inside a group (Notification grouping). Switch on Snooze on each line, Dismiss on each line or both, and every line of a group gets its own icon at the end. Protected notifications keep only the snooze icon. The lock screen can have its own setting.
+- New: Open without dismissing (Notifications tab, or long-press a notification). For apps like calendars, where a dismissed notification counts as done: tapping one of their notifications opens it without telling the app it was dismissed. Choose per app whether it hides after opening (until the app updates it) or stays.
+
 ## 3.0
 
 - New: Time and date (Shade tab). Choose how notification times read: 24 or 12 hours, with or without seconds, a date format, your own pattern, or "5 min ago". And show a clock with the date above the shade, on the lock screen too, in the size and colour you like. Widgets can follow the shade or use their own format.
