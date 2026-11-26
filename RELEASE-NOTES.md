@@ -2,6 +2,13 @@
 
 What changed in each version of [Bottom notifications](https://play.google.com/store/apps/details?id=com.bottomnotifications.app), newest first. The same text as the app's What's new page.
 
+## 3.2
+
+- New: Media player styles (Shade tab, Media player). The media player was rebuilt: pick Classic, Samsung, Android 16 or HyperOS, each with its own layout, buttons, seek bar and animations. New installs start with the style of the phone's maker; if you already use Bottom notifications, Classic stays until you pick another.
+- New (Pro): Design your own media player. Start from any style and choose what each line shows (song, artist, album, next song, app, output, buttons), the order, sizes, colours, fonts, the card and the album art, with a live preview. Rename, duplicate, export and import your styles, and give any app its own style, also by long-pressing the player.
+- New (Pro): Looks and animations for your styles: button icon sets, shapes, colours and press effects, play / pause changes, cover and text changes on a new song, tap and playback effects, seek bar drawings and thumbs.
+- New: Full-screen notifications show a media notification as its player, in the shade's style or (Pro) a style of their own. The lock-screen shade (Pro) can have its own style too.
+
 ## 3.1
 
 - New (Pro): Show extra buttons (Shade tab, Buttons and progress bar). Some apps put buttons inside their own notification design, where they did not show up. Switch it on and they appear on a line of their own under the app's buttons, in the shade, on the lock screen and in widgets.
