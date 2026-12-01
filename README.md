@@ -29,12 +29,13 @@ And it works on your **lock screen** too: open the shade right over the lock scr
 ---
 
 <!-- whats-new:start -->
-## 🆕 What's new in 3.2
+## 🆕 What's new in 3.3
 
-- New: Media player styles (Shade tab, Media player). The media player was rebuilt: pick Classic, Samsung, Android 16 or HyperOS, each with its own layout, buttons, seek bar and animations. New installs start with the style of the phone's maker; if you already use Bottom notifications, Classic stays until you pick another.
-- New (Pro): Design your own media player. Start from any style and choose what each line shows (song, artist, album, next song, app, output, buttons), the order, sizes, colours, fonts, the card and the album art, with a live preview. Rename, duplicate, export and import your styles, and give any app its own style, also by long-pressing the player.
-- New (Pro): Looks and animations for your styles: button icon sets, shapes, colours and press effects, play / pause changes, cover and text changes on a new song, tap and playback effects, seek bar drawings and thumbs.
-- New: Full-screen notifications show a media notification as its player, in the shade's style or (Pro) a style of their own. The lock-screen shade (Pro) can have its own style too.
+- New: Snooze all, Dismiss all and Close all for full-screen notifications. When several are waiting, a row with these buttons shows under Snooze, Dismiss and Close, so you no longer close them one by one. With Pro, switch each one off in the full-screen Buttons settings.
+- New (Pro): Your own colours for the shade buttons (Shade tab). Give Clear all, Settings, Release held, Do Not Disturb and Snooze all a background, icon colour and border, all together or each its own. The lock screen can have its own colours too.
+- New (Pro): Full-screen buttons can each have their own look: colours, border, text size, bold and side padding. Text can now be as small as 8 sp.
+- Full-screen buttons now move to a second line when their names do not fit, instead of being cut off.
+- New: Notifications start at the top (Shade tab). The shade opens at its full height and fills from the top down, with its buttons at the bottom. The lock-screen shade can have its own setting.
 
 [All release notes](RELEASE-NOTES.md)
 <!-- whats-new:end -->
@@ -89,6 +90,7 @@ Please search the [open issues](../../issues) first to avoid duplicates.
 **Buttons at the bottom of the shade**
 
 - Clear all and Settings, plus Release held, Do Not Disturb and Snooze all. Choose which ones show and their order.
+- **Your own colours** (Pro) - a background (a colour, a gradient, the theme's or none, with its opacity), an icon colour (or automatic contrast) and a border, for all the buttons together or each one its own. The lock screen can have its own.
 
 **Browsing styles and animations**
 
@@ -100,6 +102,7 @@ Please search the [open issues](../../issues) first to avoid duplicates.
 **Size, place and style**
 
 - Maximum width and height and the shade's position (left, centre or right), set separately for portrait and landscape.
+- Notifications start at the top, if you like: the shade opens at its full height and fills from the top down, like a phone's own shade.
 - Space between notifications, the gap above the navigation bar, sort direction and a background overlay.
 - Style every part of a notification: background and border (gradients too), header, body (hide pictures if you like), buttons, progress bar and the media player.
 
@@ -211,9 +214,10 @@ The notifications that matter can take the whole screen when they arrive.
 - **Choose what shows full screen** - apps you pick, notifications that contain a trigger word, or any Notification manager rule (Show full screen). One more way in: long-press a notification and pick "Show this app full screen".
 - **Snooze, dismiss or close** - Close takes it off the screen and leaves it in the shade; the notification's own buttons and reply work right there, and a tap opens it.
 - **On the lock screen too** - each app, word or rule can show over the lock screen and wake the screen, keep alerting until you react, and wait a while before the next one (cooldown).
-- **Several at once** - one after another, the newest replacing the one shown, or stacked to swipe through. Do Not Disturb is followed if you like.
+- **Several at once** - one after another, the newest replacing the one shown, or stacked to swipe through: swipe anywhere and the next one slides in with your finger. Do Not Disturb is followed if you like.
+- **All at once** - when several are waiting, Snooze all, Dismiss all and Close all show under Snooze, Dismiss and Close, so you never close them one by one (switch each off with Pro).
 - **Your look** - a dimmed or coloured background or the notification's own picture, a card or edge to edge, buttons as labels or round icons, the shade's animations, and closing by itself.
-- **The shade's styling** - the card's colour (a gradient too, or no card), border and corners; the size, bold and colour of the app name, time, title and text, their alignment and line limits; the large icon's shape; a font of its own; and the buttons' colours, corners, padding and border.
+- **The shade's styling** - the card's colour (a gradient too, or no card), border and corners; the size, bold and colour of the app name, time, title and text, their alignment and line limits; the large icon's shape; a font of its own; and the buttons' colours, corners, padding and border. Each of Snooze, Dismiss and Close (and their "all" versions) can have a look of its own: colours, border, text size down to 8 sp, bold and side padding. Buttons whose names do not fit move to a second line instead of being cut off.
 - **Show only what you want** - switch the app icon, app name, time, large icon, title, text and picture on or off one by one. A picture is always shown whole, as large as the screen allows.
 - **Music too** - a media notification shows its player, with Snooze, Dismiss and Close below it: in the shade's media player style, or (Pro) a style of its own.
 ---
@@ -291,9 +295,9 @@ A rule watches for the notifications you describe, then acts on them - no tappin
 
 ## ⭐ Free and Pro
 
-Bottom notifications is free to use. **Pro** is a one-time purchase - no subscription, no recurring charges - and unlocks themes and the theme editor, the lock screen shade, button and Screen lighting, full-screen notifications for more than one app (with trigger words, rules, the lock screen and their look), per-app colours, fonts, line limits and filters, your own media player styles and per-app styles, full shade styling and browsing styles, extra buttons from an app's own notification design, button gestures, the Action wheel and Edge swipe actions, the icon cluster and button animations, animation speed, button behaviour, grouping, unlimited rules, and the other 33 animals with every animal setting.
+Bottom notifications is free to use. **Pro** is a one-time purchase - no subscription, no recurring charges - and unlocks themes and the theme editor, the lock screen shade, button and Screen lighting, full-screen notifications for more than one app (with trigger words, rules, the lock screen and their look), per-app colours, fonts, line limits and filters, your own media player styles and per-app styles, full shade styling and browsing styles, the shade buttons' colours, extra buttons from an app's own notification design, button gestures, the Action wheel and Edge swipe actions, the icon cluster and button animations, animation speed, button behaviour, grouping, unlimited rules, and the other 33 animals with every animal setting.
 
-Free includes the bottom shade, the notification font, time and date formats with the clock above the shade, full-screen notifications for one app, every built-in media player style, the floating button's look and position (off-screen too, a separate position when snapped, and locking it in place), snooze and Actions, pinning a notification, Open without dismissing, the Clear all and Settings shade buttons, the controls in bn's own notification, one rule, Screen lighting with every effect and option, Edge swipe to open the shade (each strip can have its own touch area), a separate shade icon for your launcher, backup and restore, the Labrador and the House Cat, Material You, icon packs, and the icon strip and count widgets.
+Free includes the bottom shade (filled from the bottom or from the top), the notification font, time and date formats with the clock above the shade, full-screen notifications for one app, every built-in media player style, the floating button's look and position (off-screen too, a separate position when snapped, and locking it in place), snooze and Actions, pinning a notification, Open without dismissing, the Clear all and Settings shade buttons, the controls in bn's own notification, one rule, Screen lighting with every effect and option, Edge swipe to open the shade (each strip can have its own touch area), a separate shade icon for your launcher, backup and restore, the Labrador and the House Cat, Material You, icon packs, and the icon strip and count widgets.
 
 If Pro ever ends, your Pro settings are kept and come back when Pro does.
 

@@ -2,6 +2,14 @@
 
 What changed in each version of [Bottom notifications](https://play.google.com/store/apps/details?id=com.bottomnotifications.app), newest first. The same text as the app's What's new page.
 
+## 3.3
+
+- New: Snooze all, Dismiss all and Close all for full-screen notifications. When several are waiting, a row with these buttons shows under Snooze, Dismiss and Close, so you no longer close them one by one. With Pro, switch each one off in the full-screen Buttons settings.
+- New (Pro): Your own colours for the shade buttons (Shade tab). Give Clear all, Settings, Release held, Do Not Disturb and Snooze all a background, icon colour and border, all together or each its own. The lock screen can have its own colours too.
+- New (Pro): Full-screen buttons can each have their own look: colours, border, text size, bold and side padding. Text can now be as small as 8 sp.
+- Full-screen buttons now move to a second line when their names do not fit, instead of being cut off.
+- New: Notifications start at the top (Shade tab). The shade opens at its full height and fills from the top down, with its buttons at the bottom. The lock-screen shade can have its own setting.
+
 ## 3.2
 
 - New: Media player styles (Shade tab, Media player). The media player was rebuilt: pick Classic, Samsung, Android 16 or HyperOS, each with its own layout, buttons, seek bar and animations. New installs start with the style of the phone's maker; if you already use Bottom notifications, Classic stays until you pick another.
