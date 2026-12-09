@@ -26,18 +26,15 @@ Bottom notifications puts a notification shade at the **bottom** of your screen,
 
 It is also a full **notification manager**: rules that watch for the notifications you describe and act on them for you, all on your device.
 
-And it works on your **lock screen** too: open the shade right over the lock screen and reply without unlocking, with the floating button sitting on the lock screen, one tap from your notifications, and Screen lighting playing there when something arrives.
+And it works on your **lock screen** too: open the shade right over the lock screen and reply without unlocking, with the floating button sitting on the lock screen, one tap from your notifications, Screen lighting playing there when something arrives, and the screen waking up for a new notification if you like.
 
 ---
 
 <!-- whats-new:start -->
-## 🆕 What's new in 3.3
+## 🆕 What's new in 3.3.1
 
-- New: Snooze all, Dismiss all and Close all for full-screen notifications. When several are waiting, a row with these buttons shows under Snooze, Dismiss and Close, so you no longer close them one by one. With Pro, switch each one off in the full-screen Buttons settings.
-- New (Pro): Your own colours for the shade buttons (Shade tab). Give Clear all, Settings, Release held, Do Not Disturb and Snooze all a background, icon colour and border, all together or each its own. The lock screen can have its own colours too.
-- New (Pro): Full-screen buttons can each have their own look: colours, border, text size, bold and side padding. Text can now be as small as 8 sp.
-- Full-screen buttons now move to a second line when their names do not fit, instead of being cut off.
-- New: Notifications start at the top (Shade tab). The shade opens at its full height and fills from the top down, with its buttons at the bottom. The lock-screen shade can have its own setting.
+- New (Pro): Full-screen notifications can show their card at the bottom of the screen (full-screen Look settings, Layout: Card at the bottom).
+- New (Pro): Wake the screen (General tab, Lock screen card). A new notification turns the screen on while it is off, except for the apps you pick and the ones Do Not Disturb holds back.
 
 [All release notes](RELEASE-NOTES.md)
 <!-- whats-new:end -->
@@ -59,7 +56,7 @@ Please search the [open issues](../../issues) first to avoid duplicates.
 ## ✨ At a glance
 
 - **A shade at the bottom** - your notifications slide up from where your thumb is, in a list or one of 20 browsing styles.
-- **On your lock screen** - the shade opens right over the lock screen (reply without unlocking if you like), the floating button can sit on the lock screen too, one tap away, with its gestures and Action wheel, and Screen lighting plays there as well. [More below](#-on-your-lock-screen).
+- **On your lock screen** - the shade opens right over the lock screen (reply without unlocking if you like), the floating button can sit on the lock screen too, one tap away, with its gestures and Action wheel, Screen lighting plays there as well, and new notifications can wake the screen. [More below](#-on-your-lock-screen).
 - **A notification manager** - rules that silence, hold, snooze, dismiss, pin, protect, remind, copy codes, reply or press buttons for you. [More below](#-the-notification-manager).
 - **A floating button you design** - shape, size, colours, icons around it, animations, and where it goes when you type, watch a video or turn the phone.
 - **Gestures everywhere** - a tap plus 16 swipes on the button, an Action wheel, and invisible Edge swipe strips on the sides of the screen.
@@ -117,7 +114,7 @@ Please search the [open issues](../../issues) first to avoid duplicates.
 
 **Notification grouping**
 
-- Fold a chatty app into a single row: its icon, a count, and a line per notification. Tap opens the app, Snooze all brings the whole group back later, and one swipe clears it. Switch on a snooze icon or an X on each line to snooze or dismiss just that one (protected notifications keep only the snooze icon). Turn it on per app, from the settings or by long-pressing a row of the app that's annoying you.
+- Fold a chatty app into a single row: its icon, a count, and a line per notification. Tap opens the app, Snooze all brings the whole group back later, and one swipe clears it. Show each line's text under its title too (a message, a sync status), if you like. Switch on a snooze icon or an X on each line to snooze or dismiss just that one (protected notifications keep only the snooze icon). Turn it on per app, from the settings or by long-pressing a row of the app that's annoying you.
 
 **What shows up**
 
@@ -134,6 +131,7 @@ Your notifications at the bottom of the lock screen too - no unlocking just to s
 
 - **Lock screen shade** - open the shade right over the lock screen: read, swipe away, snooze, use the notification's buttons and reply without unlocking (or ask for an unlock first, your choice). It can have its own look (a clock and date above it too, in place of the lock screen's own), and opening a notification asks for the unlock.
 - **Button on the lock screen** - the floating button sits on the lock screen while the phone is locked: tap it to open the shade, hold it, then drag or fling it to move it. Its gestures and Action wheel work there too (an action that opens an app asks for the unlock first), and it appears and hides with the floating button's animation. It shares the floating button's position and settings, and any setting (or its position) can be different on the lock screen. Needs the accessibility service.
+- **Wake the screen** - a new notification turns the screen on when it is off, so you see it right away (handy in the car). Every app wakes it except the ones you pick, and Do Not Disturb keeps it dark unless the notification is allowed through.
 - **Screen lighting on the lock screen** - a new notification lights up the lock screen too, round the lock-screen button, also when it wakes the screen; unlock while it plays and it carries on over your home screen. Any of its settings can be different on the lock screen. Needs the accessibility service.
 - **Other ways** - a Bottom notifications widget on the lock screen (on Samsung with Good Lock), or an automation app like MacroDroid opening the shade from a volume-button long press. The app shows you how, step by step.
 
@@ -172,7 +170,7 @@ Both are part of Pro.
 **Button gestures**
 
 - A tap plus 8 swipe directions, each with a short and a long swipe - 16 slots, each doing whatever you choose, with a visual configurator for the directions and distances.
-- **Or an Action wheel** - swipe from the button and a wheel of actions opens in three rings around it: slide onto one and lift. The rings follow the button's shape, and slots that would fall off screen move to where you can reach them. Rename slots, drag to swap them, choose the icon size, spacing, names, vibration, background dim, opacity and opening speed, and whether the wheel opens where you touch or at a fixed spot.
+- **Or an Action wheel** - swipe from the button and a wheel of actions opens in three rings around it: slide onto one and lift. The rings follow the button's shape, and slots that would fall off screen move to where you can reach them. Rename slots, give an app slot its own icon (from an icon pack or a picture), drag to swap them, choose the icon size, spacing, names, vibration, background dim, opacity and opening speed, and whether the wheel opens where you touch or at a fixed spot.
 - A small animation (Nudge, Tilt, Pop or Glow) confirms the gesture.
 
 **Edge swipe**
@@ -218,7 +216,7 @@ The notifications that matter can take the whole screen when they arrive.
 - **On the lock screen too** - each app, word or rule can show over the lock screen and wake the screen, keep alerting until you react, and wait a while before the next one (cooldown).
 - **Several at once** - one after another, the newest replacing the one shown, or stacked to swipe through: swipe anywhere and the next one slides in with your finger. Do Not Disturb is followed if you like.
 - **All at once** - when several are waiting, Snooze all, Dismiss all and Close all show under Snooze, Dismiss and Close, so you never close them one by one (switch each off with Pro).
-- **Your look** - a dimmed or coloured background or the notification's own picture, a card or edge to edge, buttons as labels or round icons, the shade's animations, and closing by itself.
+- **Your look** - a dimmed or coloured background or the notification's own picture, a card (in the middle, at the top or at the bottom) or edge to edge, buttons as labels or round icons, the shade's animations, and closing by itself.
 - **The shade's styling** - the card's colour (a gradient too, or no card), border and corners; the size, bold and colour of the app name, time, title and text, their alignment and line limits; the large icon's shape; a font of its own; and the buttons' colours, corners, padding and border. Each of Snooze, Dismiss and Close (and their "all" versions) can have a look of its own: colours, border, text size down to 8 sp, bold and side padding. Buttons whose names do not fit move to a second line instead of being cut off.
 - **Show only what you want** - switch the app icon, app name, time, large icon, title, text and picture on or off one by one. A picture is always shown whole, as large as the screen allows.
 - **Music too** - a media notification shows its player, with Snooze, Dismiss and Close below it: in the shade's media player style, or (Pro) a style of its own.
@@ -297,7 +295,7 @@ A rule watches for the notifications you describe, then acts on them - no tappin
 
 ## ⭐ Free and Pro
 
-Bottom notifications is free to use. **Pro** is a one-time purchase - no subscription, no recurring charges - and unlocks themes and the theme editor, the lock screen shade, button and Screen lighting, full-screen notifications for more than one app (with trigger words, rules, the lock screen and their look), per-app colours, fonts, line limits and filters, your own media player styles and per-app styles, full shade styling and browsing styles, the shade buttons' colours, extra buttons from an app's own notification design, button gestures, the Action wheel and Edge swipe actions, the icon cluster and button animations, animation speed, button behaviour, grouping, unlimited rules, and the other 33 animals with every animal setting.
+Bottom notifications is free to use. **Pro** is a one-time purchase - no subscription, no recurring charges - and unlocks themes and the theme editor, the lock screen shade, button, Screen lighting and waking the screen, full-screen notifications for more than one app (with trigger words, rules, the lock screen and their look), per-app colours, fonts, line limits and filters, your own media player styles and per-app styles, full shade styling and browsing styles, the shade buttons' colours, extra buttons from an app's own notification design, button gestures, the Action wheel and Edge swipe actions, the icon cluster and button animations, animation speed, button behaviour, grouping, unlimited rules, and the other 33 animals with every animal setting.
 
 Free includes the bottom shade (filled from the bottom or from the top), the notification font, time and date formats with the clock above the shade, full-screen notifications for one app, every built-in media player style, the floating button's look and position (off-screen too, a separate position when snapped, and locking it in place), snooze and Actions, pinning a notification, Open without dismissing, the Clear all and Settings shade buttons, the controls in bn's own notification, one rule, Screen lighting with every effect and option, Edge swipe to open the shade (each strip can have its own touch area), a separate shade icon for your launcher, backup and restore, the Labrador and the House Cat, Material You, icon packs, and the icon strip and count widgets.
 

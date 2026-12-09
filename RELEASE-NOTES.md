@@ -2,6 +2,11 @@
 
 What changed in each version of [Bottom notifications](https://play.google.com/store/apps/details?id=com.bottomnotifications.app), newest first. The same text as the app's What's new page.
 
+## 3.3.1
+
+- New (Pro): Full-screen notifications can show their card at the bottom of the screen (full-screen Look settings, Layout: Card at the bottom).
+- New (Pro): Wake the screen (General tab, Lock screen card). A new notification turns the screen on while it is off, except for the apps you pick and the ones Do Not Disturb holds back.
+
 ## 3.3
 
 - New: Snooze all, Dismiss all and Close all for full-screen notifications. When several are waiting, a row with these buttons shows under Snooze, Dismiss and Close, so you no longer close them one by one. With Pro, switch each one off in the full-screen Buttons settings.
