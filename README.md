@@ -35,6 +35,7 @@ And it works on your **lock screen** too: open the shade right over the lock scr
 
 - New (Pro): Full-screen notifications can show their card at the bottom of the screen (full-screen Look settings, Layout: Card at the bottom).
 - New (Pro): Wake the screen (General tab, Lock screen card). A new notification turns the screen on while it is off, except for the apps you pick and the ones Do Not Disturb holds back.
+- New (Pro): Wake the screen and Keep the screen off in the Notification manager. A rule can turn the screen on for just the notifications you choose, or keep it dark for some.
 
 [All release notes](RELEASE-NOTES.md)
 <!-- whats-new:end -->
@@ -57,7 +58,7 @@ Please search the [open issues](../../issues) first to avoid duplicates.
 
 - **A shade at the bottom** - your notifications slide up from where your thumb is, in a list or one of 20 browsing styles.
 - **On your lock screen** - the shade opens right over the lock screen (reply without unlocking if you like), the floating button can sit on the lock screen too, one tap away, with its gestures and Action wheel, Screen lighting plays there as well, and new notifications can wake the screen. [More below](#-on-your-lock-screen).
-- **A notification manager** - rules that silence, hold, snooze, dismiss, pin, protect, remind, copy codes, reply or press buttons for you. [More below](#-the-notification-manager).
+- **A notification manager** - rules that silence, hold, snooze, dismiss, pin, protect, remind, copy codes, reply, press buttons or wake the screen for you. [More below](#-the-notification-manager).
 - **A floating button you design** - shape, size, colours, icons around it, animations, and where it goes when you type, watch a video or turn the phone.
 - **Gestures everywhere** - a tap plus 16 swipes on the button, an Action wheel, and invisible Edge swipe strips on the sides of the screen.
 - **Screen lighting** - the screen edge and the space around the button light up when a notification arrives.
@@ -131,7 +132,7 @@ Your notifications at the bottom of the lock screen too - no unlocking just to s
 
 - **Lock screen shade** - open the shade right over the lock screen: read, swipe away, snooze, use the notification's buttons and reply without unlocking (or ask for an unlock first, your choice). It can have its own look (a clock and date above it too, in place of the lock screen's own), and opening a notification asks for the unlock.
 - **Button on the lock screen** - the floating button sits on the lock screen while the phone is locked: tap it to open the shade, hold it, then drag or fling it to move it. Its gestures and Action wheel work there too (an action that opens an app asks for the unlock first), and it appears and hides with the floating button's animation. It shares the floating button's position and settings, and any setting (or its position) can be different on the lock screen. Needs the accessibility service.
-- **Wake the screen** - a new notification turns the screen on when it is off, so you see it right away (handy in the car). Every app wakes it except the ones you pick, and Do Not Disturb keeps it dark unless the notification is allowed through.
+- **Wake the screen** - a new notification turns the screen on when it is off, so you see it right away (handy in the car). Every app wakes it except the ones you pick, and Do Not Disturb keeps it dark unless the notification is allowed through. Notification manager rules can wake it for just the notifications you choose, or keep it dark for some.
 - **Screen lighting on the lock screen** - a new notification lights up the lock screen too, round the lock-screen button, also when it wakes the screen; unlock while it plays and it carries on over your home screen. Any of its settings can be different on the lock screen. Needs the accessibility service.
 - **Other ways** - a Bottom notifications widget on the lock screen (on Samsung with Good Lock), or an automation app like MacroDroid opening the shade from a volume-button long press. The app shows you how, step by step.
 
@@ -250,6 +251,7 @@ A rule watches for the notifications you describe, then acts on them - no tappin
 - **Copy** a verification code, a phone number, or the text to the clipboard the moment it arrives.
 - **Press a notification's own buttons, send a reply, or open it** for you.
 - **Pin, unpin, protect or unprotect** it in the shade.
+- **Wake the screen** for it when the screen is off, or **keep the screen off** for it, even with Wake the screen on (Pro).
 - Any action can wait a while before it runs.
 
 **What a rule can match on**

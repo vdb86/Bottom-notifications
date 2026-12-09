@@ -6,6 +6,7 @@ What changed in each version of [Bottom notifications](https://play.google.com/s
 
 - New (Pro): Full-screen notifications can show their card at the bottom of the screen (full-screen Look settings, Layout: Card at the bottom).
 - New (Pro): Wake the screen (General tab, Lock screen card). A new notification turns the screen on while it is off, except for the apps you pick and the ones Do Not Disturb holds back.
+- New (Pro): Wake the screen and Keep the screen off in the Notification manager. A rule can turn the screen on for just the notifications you choose, or keep it dark for some.
 
 ## 3.3
 
