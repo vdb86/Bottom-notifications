@@ -36,6 +36,7 @@ And it works on your **lock screen** too: open the shade right over the lock scr
 - New (Pro): Full-screen notifications can show their card at the bottom of the screen (full-screen Look settings, Layout: Card at the bottom).
 - New (Pro): Wake the screen (General tab, Lock screen card). A new notification turns the screen on while it is off, except for the apps you pick and the ones Do Not Disturb holds back.
 - New (Pro): Wake the screen and Keep the screen off in the Notification manager. A rule can turn the screen on for just the notifications you choose, or keep it dark for some.
+- New (Pro): A black background for Screen lighting on the lock screen (General tab, Lock screen card, Lock screen lighting), with its own brightness, how long it stays, and the clock and date placed and sized your way.
 
 [All release notes](RELEASE-NOTES.md)
 <!-- whats-new:end -->
@@ -134,6 +135,7 @@ Your notifications at the bottom of the lock screen too - no unlocking just to s
 - **Button on the lock screen** - the floating button sits on the lock screen while the phone is locked: tap it to open the shade, hold it, then drag or fling it to move it. Its gestures and Action wheel work there too (an action that opens an app asks for the unlock first), and it appears and hides with the floating button's animation. It shares the floating button's position and settings, and any setting (or its position) can be different on the lock screen. Needs the accessibility service.
 - **Wake the screen** - a new notification turns the screen on when it is off, so you see it right away (handy in the car). Every app wakes it except the ones you pick, and Do Not Disturb keeps it dark unless the notification is allowed through. Notification manager rules can wake it for just the notifications you choose, or keep it dark for some.
 - **Screen lighting on the lock screen** - a new notification lights up the lock screen too, round the lock-screen button, also when it wakes the screen; unlock while it plays and it carries on over your home screen. Any of its settings can be different on the lock screen. Needs the accessibility service.
+- **Black background** (Pro) - when Wake the screen turns the screen on for a notification, the lock-screen lighting can play on black at its own brightness, for as long as you choose, with a clock and a date, each switched on separately and in its own size, placed where you want them. **Try it** shows you the real screen first. The floating button stays on top; a tap anywhere else brings back the lock screen.
 - **Other ways** - a Bottom notifications widget on the lock screen (on Samsung with Good Lock), or an automation app like MacroDroid opening the shade from a volume-button long press. The app shows you how, step by step.
 
 Both are part of Pro.
@@ -204,7 +206,7 @@ A new notification lights up the screen, with a screen-border effect and an effe
 - In the notification's colour, your theme's or your own, with width, opacity and duration.
 - Only notifications that alert you light it up - silent, ongoing and progress ones don't - and the light fades when its notification goes away.
 - Rules can light up in their own style.
-- On the lock screen too (Pro), with its own look if you like - [see above](#-on-your-lock-screen).
+- On the lock screen too (Pro), with its own look if you like, even on a black background with a clock and date - [see above](#-on-your-lock-screen).
 
 ---
 
@@ -371,6 +373,7 @@ If something reads wrong in your language, please [report it](../../issues/new?t
 - Available in **50 languages** (see above).
 - Works on **Android 10 and newer**, including foldables.
 - Starts again by itself after a restart or an app update.
+- Every long page and list in the settings has a scrollbar on the right edge: drag it to jump up or down.
 - Some phones aggressively close background apps. If the button ever disappears, the in-app tips help keep it running.
 
 ---
