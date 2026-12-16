@@ -31,12 +31,11 @@ And it works on your **lock screen** too: open the shade right over the lock scr
 ---
 
 <!-- whats-new:start -->
-## 🆕 What's new in 3.3.1
+## 🆕 What's new in 3.3.2
 
-- New (Pro): Full-screen notifications can show their card at the bottom of the screen (full-screen Look settings, Layout: Card at the bottom).
-- New (Pro): Wake the screen (General tab, Lock screen card). A new notification turns the screen on while it is off, except for the apps you pick and the ones Do Not Disturb holds back.
-- New (Pro): Wake the screen and Keep the screen off in the Notification manager. A rule can turn the screen on for just the notifications you choose, or keep it dark for some.
-- New (Pro): A black background for Screen lighting on the lock screen (General tab, Lock screen card, Lock screen lighting), with its own brightness, how long it stays, and the clock and date placed and sized your way.
+- The Action wheel keeps its layout near a screen edge, also when the button is snapped. A ring that does not fit becomes one arc round the button, with its actions in the same order (the icons get a little smaller when there is not enough room), instead of scattering the ones that did not fit. The wheel editor has a new Preview to see the wheel as a button snapped to the bottom edge or in a corner opens it.
+- New (Pro): Your own Action wheel layouts for a snapped button. In the wheel editor, set When snapped to My layouts and arrange one layout along an edge and one for a corner, each with its own icon size and spacing (they start as a copy of the automatic arcs). The edge layout is used when the whole half wheel fits next to the button, the corner one otherwise, mirrored on the other edges and corners.
+- New (Pro): Clear all actions in the Action wheel editor empties every slot of the wheel at once (after a confirmation). While you edit a snapped layout, it clears only that layout.
 
 [All release notes](RELEASE-NOTES.md)
 <!-- whats-new:end -->
@@ -173,7 +172,7 @@ Both are part of Pro.
 **Button gestures**
 
 - A tap plus 8 swipe directions, each with a short and a long swipe - 16 slots, each doing whatever you choose, with a visual configurator for the directions and distances.
-- **Or an Action wheel** - swipe from the button and a wheel of actions opens in three rings around it: slide onto one and lift. The rings follow the button's shape, and slots that would fall off screen move to where you can reach them. Rename slots, give an app slot its own icon (from an icon pack or a picture), drag to swap them, choose the icon size, spacing, names, vibration, background dim, opacity and opening speed, and whether the wheel opens where you touch or at a fixed spot.
+- **Or an Action wheel** - swipe from the button and a wheel of actions opens in three rings around it: slide onto one and lift. The rings follow the button's shape; near a screen edge (or with the button snapped) a ring that does not fit becomes one arc round the button, its actions in the same order, and the editor previews the wheel as a snapped button opens it. Or give a snapped button two layouts of your own, one along an edge and one for a corner, each with its own icon size and spacing, mirrored on the other edges and corners. Rename slots, give an app slot its own icon (from an icon pack or a picture), drag to swap them, clear them all at once, choose the icon size, spacing, names, vibration, background dim, opacity and opening speed, and whether the wheel opens where you touch or at a fixed spot.
 - A small animation (Nudge, Tilt, Pop or Glow) confirms the gesture.
 
 **Edge swipe**
